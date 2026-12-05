@@ -48,7 +48,7 @@ pipeline {
                 sh 'mkdir -p dependency-check-report zap-report'
                 
                 dependencyCheck(
-                    additionalArguments: '--scan . --format HTML --format XML --out dependency-check-report --nvdApiKey TU_NVD_API_KEY',
+                    additionalArguments: '--scan . --format HTML --format XML --out dependency-check-report --nvdApiKey 0B18C0EC-1401-4395-8C94-1D34A0CDB970',
                     odcInstallation: 'Dependency-Check'
                 )
                 dependencyCheckPublisher pattern: 'dependency-check-report/dependency-check-report.xml'
