@@ -49,7 +49,7 @@ pipeline {
 
                 // Analisis SCA de dependencias con OWASP Dependency-Check
                 dependencyCheck(
-                    additionalArguments: '--format HTML --format XML --out dependency-check-report --disableNvd',
+                    additionalArguments: '--format HTML --format XML --out dependency-check-report --noupdate',
                     odcInstallation: 'Dependency-Check'
                 )
                 dependencyCheckPublisher(pattern: 'dependency-check-report/dependency-check-report.xml')
